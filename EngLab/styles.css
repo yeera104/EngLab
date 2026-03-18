@@ -1,0 +1,29 @@
+diff --git a/styles.css b/styles.css
+new file mode 100644
+index 0000000000000000000000000000000000000000..b8138b0b380bfc4930c4e45890a5d11f6c2909a3
+--- /dev/null
++++ b/styles.css
+@@ -0,0 +1,23 @@
++:root {
++  --bg1: #351a7f;
++  --bg2: #ff2ea6;
++  --bg3: #2f9bff;
++}
++body { margin:0; font-family: Nunito, sans-serif; background: linear-gradient(135deg,var(--bg1),var(--bg3)); color:#1f1440; }
++.container { width:min(1100px, 92vw); margin:0 auto; }
++.hero { padding: 3rem 0; text-align:center; color:#fff; background: radial-gradient(circle at 20% 20%, #ffd84d99, transparent 30%), radial-gradient(circle at 75% 0%, #ff4bc288, transparent 35%); }
++.card { background:#ffffffee; border-radius:18px; padding:1.2rem; margin:1rem 0; box-shadow:0 10px 24px rgba(0,0,0,.18); }
++.auth-grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap:1rem; }
++form { display:flex; flex-direction:column; gap:.6rem; }
++input,select,button { font:inherit; border-radius:12px; padding:.7rem; }
++input,select { border:2px solid #e6dcff; }
++.btn { border:0; color:#fff; font-weight:800; cursor:pointer; }
++.btn--primary { background:linear-gradient(120deg,#ff4bc2,#ff7d55); }
++.btn--secondary { background:linear-gradient(120deg,#5d2be0,#4b8fff); }
++.levels__grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); gap:.8rem; }
++.level-card { border:2px solid #e8ddff; border-radius:14px; padding:1rem; background:#fff; }
++.lessons { margin:.5rem 0 0; padding-left:1.1rem; }
++.lessons li { margin:.2rem 0; }
++.mission { display:none; margin-top:.8rem; padding:1rem; border-radius:12px; color:#fff; background:linear-gradient(145deg,#2a165f,#4b26bc); }
++.mission.visible { display:block; }
++.history-item { border-bottom:1px solid #eee; padding:.45rem 0; }

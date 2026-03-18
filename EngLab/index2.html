@@ -1,0 +1,81 @@
+diff --git a/index.html b/index.html
+new file mode 100644
+index 0000000000000000000000000000000000000000..f424c023fcdf6a6c7fbfacc702a19a32ae4c3a22
+--- /dev/null
++++ b/index.html
+@@ -0,0 +1,75 @@
++<!DOCTYPE html>
++<html lang="ru">
++<head>
++  <meta charset="UTF-8" />
++  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
++  <title>EngLab — яркое изучение английского</title>
++  <link rel="preconnect" href="https://fonts.googleapis.com">
++  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
++  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
++  <link rel="stylesheet" href="styles.css" />
++</head>
++<body>
++  <header class="hero">
++    <div class="hero__content container">
++      <h1>EngLab</h1>
++      <p>Онлайн-платформа: регистрируйся, учись и храни результаты в аккаунте.</p>
++    </div>
++  </header>
++
++  <main class="container">
++    <section class="card">
++      <h2>Аккаунт</h2>
++      <div class="auth-grid">
++        <form id="registerForm">
++          <h3>Регистрация</h3>
++          <input id="regName" placeholder="Имя" required>
++          <input id="regEmail" type="email" placeholder="Email" required>
++          <input id="regPassword" type="password" placeholder="Пароль" minlength="6" required>
++          <select id="regLevel" required>
++            <option value="">Уровень</option>
++            <option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option>
++          </select>
++          <button class="btn btn--secondary" type="submit">Создать аккаунт</button>
++        </form>
++
++        <form id="loginForm">
++          <h3>Вход</h3>
++          <input id="loginEmail" type="email" placeholder="Email" required>
++          <input id="loginPassword" type="password" placeholder="Пароль" required>
++          <button class="btn btn--primary" type="submit">Войти</button>
++        </form>
++      </div>
++      <p id="authMessage"></p>
++    </section>
++
++    <section class="card">
++      <h2>Курсы по уровням</h2>
++      <div id="levelsGrid" class="levels__grid"></div>
++    </section>
++
++    <section class="card">
++      <h2>Сохранить результат занятия</h2>
++      <form id="resultForm" class="result-form">
++        <input id="lessonId" placeholder="ID занятия (например A2-03)" required>
++        <input id="score" type="number" min="0" max="100" placeholder="Баллы 0-100" required>
++        <input id="notes" placeholder="Комментарий (необязательно)">
++        <button class="btn btn--primary" type="submit">Сохранить в БД</button>
++      </form>
++      <p id="resultMessage"></p>
++      <div id="history"></div>
++    </section>
++
++    <section class="card feature">
++      <h2>Фишка: Glow Missions</h2>
++      <div class="feature__controls">
++        <input id="interestInput" type="text" placeholder="Интерес: музыка, спорт, IT..." />
++        <button id="generateMission" class="btn btn--secondary">Сгенерировать</button>
++      </div>
++      <div id="missionResult" class="mission"></div>
++    </section>
++  </main>
++
++  <script src="script.js"></script>
++</body>
++</html>

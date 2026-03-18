@@ -1,0 +1,13 @@
+diff --git a/Dockerfile b/Dockerfile
+new file mode 100644
+index 0000000000000000000000000000000000000000..bced2ae332ae41f437c62b681ad84ab0760e42df
+--- /dev/null
++++ b/Dockerfile
+@@ -0,0 +1,7 @@
++FROM python:3.12-slim
++WORKDIR /app
++COPY . .
++EXPOSE 4173
++ENV HOST=0.0.0.0
++ENV PORT=4173
++CMD ["python", "app.py"]

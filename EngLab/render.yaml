@@ -1,0 +1,24 @@
+diff --git a/render.yaml b/render.yaml
+new file mode 100644
+index 0000000000000000000000000000000000000000..a9169a869397022012239ecfd501c5ee8ef7ab9c
+--- /dev/null
++++ b/render.yaml
+@@ -0,0 +1,18 @@
++services:
++  - type: web
++    name: englab
++    env: python
++    plan: free
++    buildCommand: "echo 'no build needed'"
++    startCommand: "python app.py"
++    envVars:
++      - key: HOST
++        value: 0.0.0.0
++      - key: PORT
++        value: 10000
++      - key: DB_PATH
++        value: /var/data/englab.db
++    disks:
++      - name: englab-data
++        mountPath: /var/data
++        sizeGB: 1
